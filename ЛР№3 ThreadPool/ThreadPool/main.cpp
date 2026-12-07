@@ -82,7 +82,7 @@ int main()
 {
 #ifdef _WIN32
     // Настраиваем вывод русского текста в консоль Windows.
-    _setmode(_fileno(stdout), _O_U16W);
+    _setmode(_fileno(stdout), _O_U16TEXT);
 #else
     try { std::locale::global(std::locale("")); } catch (...) {}
 #endif
